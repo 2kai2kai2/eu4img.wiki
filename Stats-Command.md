@@ -17,11 +17,12 @@ That said, please note that all values are that of the last month. Significant c
 In discord, find the channel that you want the stats image to be posted to. Type `$stats` where the `$` may be another character depending on the command character.
 You will receive a message via DM on discord from the bot, requesting the uncompressed .eu4 save file. There are two options for doing this.
 
-a: Send a direct link to the .eu4 save file. The bot provides a link to a website from which you can do this: https://www.filesend.jp/l/en-US/ where you can upload the save file, then, DO NOT click Copy Link.
+a: If you have Discord Nitro with a 50mb upload limit, you can directly send the uncompressed .eu4 save file to the bot. Just send as an attachment in the DM channel.
+
+b: For the rest of us, send a direct link to the .eu4 save file. The bot provides a link to a website from which you can do this: https://www.filesend.jp/l/en-US/ where you can upload the save file, then, DO NOT click Copy Link.
 Right click on the DOWNLOAD button and Copy Link Address from that. Paste it into the DM channel.
 ![](https://cdn.discordapp.com/attachments/655980109676675072/676298795343937537/unknown.png)
 
-b: If you have Discord Nitro with a 50mb upload limit, you can directly send the uncompressed .eu4 save file to the bot. Just send as an attachment in the DM channel.
 
 Next, once the save file is successfully parsed, the bot will prompt you to send the political mapmode screenshot. This one you can simply send as an attachment. Make sure that the map has not been edited and is in the .png format.
 
