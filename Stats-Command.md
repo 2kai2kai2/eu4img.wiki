@@ -26,7 +26,10 @@ Right click on the DOWNLOAD button and Copy Link Address from that. Paste it int
 
 Next, once the save file is successfully parsed, the bot will prompt you to send the political mapmode screenshot. This one you can simply send as an attachment. Make sure that the map has not been edited and is in the .png format.
 
-Once this has been sent, the bot will prompt you to edit the players list. For any players you want to remove from the list, type `remove [nation]` where `[nation]` is replaced by the nation's name or tag. When you are finished, type `done`.
+Once this has been sent, the bot will prompt you to edit the players list.
+For any players you want to remove from the list, type `remove [nation]` where `[nation]` is replaced by the nation's name or tag. 
+For any players you want to add to the list, type `add [player], [nation]` where `[player]` and `[nation]` are the player name to include and the nation's name or tag, respectively.
+When you are finished, type `done`.
 
 The bot will then process for a bit, before sending your stats image to the channel you originally sent the command to.
 At any time during this process, you can type `$cancel` in the DM channel to cancel the process.
