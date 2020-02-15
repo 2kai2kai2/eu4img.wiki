@@ -11,7 +11,6 @@ That said, please note that all values are that of the last month. Significant c
 ### What do I need from my game?
 1. An uncompressed (un-check compress in-game) .eu4 save file. Do not edit the file, or there is a risk of the program failing to parse it. If you accidentally save it compressed, open the save in in-game and re-save as uncompressed.
 2. A Political Mapmode screenshot. When on the political mapmode in-game, press f10. The screenshot will appear in your eu4 files. (/Documents/Paradox Interactive/Europa Universalis IV/Screenshots)
-3. Depending on the eu4 version, a Players Mapmode screenshot. In different versions of the game, the screenshot button may not work on the players mapmode, so this may not be necessary. _(Currently, 1.29: Does not work)_
 
 ### How to use
 In discord, find the channel that you want the stats image to be posted to. Type `$stats` where the `$` may be another character depending on the command character.
