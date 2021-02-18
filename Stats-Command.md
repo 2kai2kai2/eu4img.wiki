@@ -4,7 +4,7 @@
 ![](https://cdn.discordapp.com/attachments/655980109676675072/655980286852464670/final_6.png)
 _Player names are covered in the above example._
 
-While Scanderbeg is a great option, it is not as easy for players to see some basic stats in. This function allows for an image posted in your discord, as easily accessible as opening discord.
+While Skanderbeg is a great option, it is not as easy for players to see some basic stats in, so stats will generate an image posted straight into your discord channel, while also automatically uploading to Skanderbeg for you.
 
 That said, please note that all values are that of the last month. Significant changes in money may represent incidental events, payments, or other one-off values. Development does not include subjects.
 
