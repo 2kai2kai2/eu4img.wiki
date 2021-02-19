@@ -1,5 +1,5 @@
 ## STATS
-
+![](https://cdn.discordapp.com/attachments/655980109676675072/812135841701822535/unknown.png)
 **This command creates an image like the following and posts it into the channel from which the command was initially sent.**
 ![Missing Image](https://cdn.discordapp.com/attachments/655980109676675072/812135841701822535/unknown.png)
 _Player names are covered in the above example, but yeah I'm Russia._
