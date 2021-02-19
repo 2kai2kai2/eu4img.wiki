@@ -1,8 +1,8 @@
 ## STATS
 
 **This command creates an image like the following and posts it into the channel from which the command was initially sent.**
-![](https://cdn.discordapp.com/attachments/655980109676675072/655980286852464670/final_6.png)
-_Player names are covered in the above example._
+![](https://cdn.discordapp.com/attachments/655980109676675072/812135841701822535/unknown.png)
+_Player names are covered in the above example, but yeah I'm Russia._
 
 While Skanderbeg is a great option, it is not as easy for players to see some basic stats in, so stats will generate an image posted straight into your discord channel, while also automatically uploading to Skanderbeg for you.
 
