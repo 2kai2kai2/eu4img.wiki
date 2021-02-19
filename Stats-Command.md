@@ -12,7 +12,7 @@ That said, please note that all values are that of the last month. Significant c
 2. A Political Mapmode screenshot. When on the political mapmode in-game, press f10. The screenshot will appear in your eu4 files. (/Documents/Paradox Interactive/Europa Universalis IV/Screenshots)
 
 ### How to use
-https://www.youtube.com/watch?v=CiPJ4NYVPLc
+![https://www.youtube.com/watch?v=CiPJ4NYVPLc](https://www.youtube.com/watch?v=CiPJ4NYVPLc)
 
 In Discord, find the channel that you want the stats image to be posted to. Type `$stats` where the `$` may be another character depending on the command character.
 You will receive a message via DM on discord from the bot, requesting the uncompressed .eu4 save file. There are two options for doing this.
