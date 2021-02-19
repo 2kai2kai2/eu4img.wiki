@@ -7,14 +7,12 @@
 > To unreserve: $delreserve
 
 > Current players list:
-
-> @Player1: France
-
-> @Player2: Austria
-
-> @Player3: Castile
-
-> @Player4: Ottomans
+```
+@Player1: France
+@Player2: Austria
+@Player3: Castile
+@Player4: Ottomans
+```
 
 ![](https://cdn.discordapp.com/attachments/655980109676675072/655987829796503584/img.png)
 _Each taken country's capital is crossed off on the map._
