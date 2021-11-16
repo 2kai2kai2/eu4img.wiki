@@ -1,4 +1,4 @@
-## Reservations
+# /reservations
 
 **This function creates a system for reserving countries, turning a channel into a reservation channel.**
 
